@@ -1,0 +1,12 @@
+{
+  "reservations": [
+    {
+      "number": 1,
+      "housing": 1,
+      "guest": "Анна",
+      "people": 2,
+      "arrival": "2027-01-10",
+      "departure": "2027-01-12"
+    }
+  ]
+}
