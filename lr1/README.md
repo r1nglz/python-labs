@@ -13,35 +13,4 @@ python main.py
 
 После изменений список автоматически записывается в data.json рядом с программой. Для демонстрации выберите пункт 7 и введите `examples/bookings.json` или `examples/bookings.xml`. Подтвердите замену списка словом «да». Пункт 6 сохраняет копию в выбранном формате.
 
-## Диаграмма классов
 
-```mermaid
-classDiagram
-    Housing <|-- Apartment
-    Housing <|-- House
-    Housing <|-- Room
-    Housing *-- Address
-    Housing *-- Rate
-    BookingBook "1" o-- "0..*" Reservation
-    Reservation --> Housing : housing ID
-    Reservation *-- Party
-    Party *-- Guest
-    Reservation *-- Stay
-    BookingBook ..> BookingError : проверка брони
-    ValueError <|-- BookingError
-    class BookingBook {
-        +put(item, update)
-        +remove(number)
-    }
-    class Reservation {
-        +int number
-        +int housing
-        +total
-    }
-    class Stay {
-        +date arrival
-        +date departure
-        +overlaps(other)
-        +nights
-    }
-```
